@@ -1,7 +1,8 @@
 const homePage = (req, res) => {
     res.render('index', {
         title: 'Meow',
-        message: 'Welcome to Meow!'
+        heading: 'Welcome to Meow!',
+        message: 'Your home for everything cats.'
     });
 };
 
