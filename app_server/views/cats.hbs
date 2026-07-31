@@ -1,5 +1,37 @@
-<h2>Meet the Breeds</h2>
+<h1>Meet the Breeds</h1>
 
 <p>
-    Welcome to our growing collection of cat breeds!
+    Discover some of the world's most beloved cat breeds.
 </p>
+
+<div class="breed-grid">
+
+    {{#each cats}}
+
+        <div class="breed-card">
+
+            <img
+                src="{{image}}"
+                alt="{{name}}"
+                class="breed-image">
+
+            <h2>{{name}}</h2>
+
+            <p>
+                <strong>Origin</strong> {{origin}}
+            </p>
+
+            <p>
+                <strong>Temperament</strong> {{temperament}}
+            </p>
+
+            <p>
+                <strong>Description</strong> {{description}}
+            </p>
+
+            <a href="/cats/{{id}}" class="breed-button">
+                Learn More →
+            </a>
+        </div>
+    {{/each}}
+</div>

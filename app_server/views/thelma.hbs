@@ -1,0 +1,44 @@
+<section class="thelma-profile">
+
+    <div class="thelma-hero">
+        <img
+            src="/images/Thelma/Thelma_Portrait.jpg"
+            alt="{{thlma.name}}"
+            class="thelma-image">
+
+        <div class="thelma-intro">
+            <h1>{{thelma.name}}</h1>
+            <h2>{{thelma.title}}</h2>
+
+            <div class="employee-badge">
+                🏆 Employee of the Month
+                <br>
+                Every Month Since {{thelma.adopted}}
+            </div>
+        </div>
+    </div>
+
+    <section class="thelma-story">
+        <h2>📖 The Story</h2>
+
+        <p>{{thelma.story}}</p>
+    </section>
+
+    <section class="thelma-personality">
+        <h2>❤️ Personality</h2>
+        <p>{{thelma.personality}}</p>
+    </section>
+
+    <section class="thelma-activities">
+        <h2>🎾 Favorite Activities</h2>
+
+        <ul>
+
+            {{#each thelma.favoriteActivities}}
+
+                <li>{{this}}</li>
+
+            {{/each}}
+        </ul>
+    </section>
+</section>
