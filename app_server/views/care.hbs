@@ -1,0 +1,19 @@
+<h1>Caring For Kitty</h1>
+
+<p class="page-intro">
+    Everything your feline friend needs for a happy, healthy life.
+</p>
+<div class="care-grid">
+
+    {{#each care}}
+
+        <div class="care-card">
+
+            <h2>{{emoji}} {{title}} </h2>
+
+            <p>
+                {{description}}
+            </p>
+        </div>
+    {{/each}}
+</div>

@@ -11,6 +11,7 @@ var catsRouter = require('./app_server/routes/cats');
 var aboutRouter = require('./app_server/routes/about');
 var contactRouter = require('./app_server/routes/contact');
 var thelmaRouter = require('./app_server/routes/thelma');
+var careRouter = require("./app_server/routes/care");
 
 var app = express();
 
@@ -30,6 +31,7 @@ app.use('/cats', catsRouter);
 app.use('/about', aboutRouter);
 app.use('/contact', contactRouter);
 app.use('/thelma', thelmaRouter);
+app.use('/care', careRouter);
 
 // catch 404 and forward to error handler
 app.use(function(req, res, next) {
