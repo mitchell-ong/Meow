@@ -3,48 +3,101 @@
     <img
             src="{{cat.image}}"
             alt="{{cat.name}}"
-            class="hero-image">
+            class="breed-hero-image">
 
     <h1>{{cat.name}}</h1>
 
     <h2 class="nickname">
         "{{cat.nickname}}"
     </h2>
+    <section class="breed-overview"></section>
+        <div class="breed-facts">
 
-    <div class="breed-facts">
+            <div class="fact-card">
+                <h3>📍 Origin</h3>
+                <p>{{cat.origin}}</p>
+            </div>
 
-        <div class="fact-card">
-            <h3>📍 Origin</h3>
-            <p>{{cat.origin}}</p>
-        </div>
+            <div class="fact-card">
+                <h3>⏳ Lifespan</h3>
+                <p>{{cat.lifespan}}</p>
+            </div>
 
-        <div class="fact-card">
-            <h3>⏳ Lifespan</h3>
-            <p>{{cat.lifespan}}</p>
-        </div>
+            <div class="fact-card">
+                <h3>⚖️ Weight</h3>
+                <p>{{cat.weight}}</p>
+            </div>
 
-        <div class="fact-card">
-            <h3>⚖️ Weight</h3>
-            <p>{{cat.weight}}</p>
-        </div>
+            <div class="fact-card">
+                <h3>🧶 Coat</h3>
+                <p>{{cat.coat}}</p>
+            </div>
 
-        <div class="fact-card">
-            <h3>🧶 Coat</h3>
-            <p>{{cat.coat}}</p>
-        </div>
+            <div class ="fact-card energy-card">
+                <h3>⚡ Energy</h3>
 
-        <div class="fact-card">
-            <h3>⚡ Energy</h3>
-            <p>{{cat.energy}}</p>
-        </div>
+                <p class="energy-description">
+                    {{cat.energy}}
+                </p>
 
-        <div class="fact-card">
-            <h3>❤️ Temperament</h3>
-            <p>{{cat.temperament}}</p>
-        </div>
+                <p class="energy-level">
+                    Energy Level: {{cat.energyLevel}}/5
+                </p>
 
-    </div>
+                <div class="energy-bar-container">
 
+                    <div class="energy-bar">
+                        <div class="energy-fill"
+                             style="width: {{energyWidth cat.energyLevel}}%">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="energy-scale">
+                   {{#ifEqual cat.energyLevel 1}}
+                       <span class="active">1</span>
+                   {{else}}
+                       <span>1</span>
+                   {{/ifEqual}}
+
+                    {{#ifEqual cat.energyLevel 2}}
+                        <span class="active">2</span>
+                    {{else}}
+                        <span>2</span>
+                    {{/ifEqual}}
+
+                    {{#ifEqual cat.energyLevel 3}}
+                        <span class="active">3</span>
+                    {{else}}
+                        <span>3</span>
+                    {{/ifEqual}}
+
+                    {{#ifEqual cat.energyLevel 4}}
+                        <span class="active">4</span>
+                    {{else}}
+                        <span>4</span>
+                    {{/ifEqual}}
+
+                    {{#ifEqual cat.energyLevel 5}}
+                        <span class="active">5</span>
+                    {{else}}
+                        <span>5</span>
+                    {{/ifEqual}}
+                </div>
+            </div>
+
+            <div class="fact-card">
+                <h3>❤️ Temperament</h3>
+                <p>{{cat.temperament}}</p>
+            </div>
+
+            <div class="fact-card">
+                <h3>🏠 Good For...</h3>
+                <p>{{cat.goodFor}}</p>
+            </div>
+
+            </div>
+    </section>
     <section class="description">
 
         <h2>About the Breed</h2>

@@ -1,0 +1,25 @@
+<h1 class="showcase">
+    Showcase
+</h1>
+
+<p class="page-intro">
+    Here are some of my favorite pictures of Thelma.
+</p>
+
+<div class="showcase-grid">
+
+    {{#each showcase}}
+
+        <div class="showcase-card">
+
+            <img
+                src="/images/Thelma/{{image}}"
+                alt="{{description}}"
+            >
+            <h2>{{title}}</h2>
+
+            <p>{{description}}</p>
+
+        </div>
+    {{/each}}
+</div>

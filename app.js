@@ -4,6 +4,7 @@ var path = require('path');
 var cookieParser = require('cookie-parser');
 var logger = require('morgan');
 var hbs = require('hbs');
+var hbs = require('./app_server/helpers/helpers');
 
 var indexRouter = require('./app_server/routes/index');
 var usersRouter = require('./app_server/routes/users');
@@ -12,7 +13,7 @@ var aboutRouter = require('./app_server/routes/about');
 var contactRouter = require('./app_server/routes/contact');
 var thelmaRouter = require('./app_server/routes/thelma');
 var careRouter = require("./app_server/routes/care");
-
+var showcaseRouter = require("./app_server/routes/showcase");
 var app = express();
 
 // view engine setup
@@ -32,6 +33,7 @@ app.use('/about', aboutRouter);
 app.use('/contact', contactRouter);
 app.use('/thelma', thelmaRouter);
 app.use('/care', careRouter);
+app.use('/showcase', showcaseRouter);
 
 // catch 404 and forward to error handler
 app.use(function(req, res, next) {
